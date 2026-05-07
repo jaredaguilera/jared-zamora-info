@@ -1,0 +1,15 @@
+{
+  "name": "info",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev --host 127.0.0.1",
+    "build": "astro build",
+    "preview": "astro preview --host 127.0.0.1"
+  },
+  "dependencies": {
+    "astro": "^5.7.10",
+    "typescript": "^5.8.3"
+  },
+  "devDependencies": {}
+}
